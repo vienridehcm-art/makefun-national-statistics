@@ -1,0 +1,96 @@
+/* Viet Nam in Numbers — a plain, official-statistics look: deep navy, white
+   cards, one teal accent. System fonts only, nothing loaded over the network.
+   Single column under 720px so the phone layout stays readable. */
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #1c2b38;
+  background: #f2f5f7;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+a { color: #0b5e7a; }
+a:hover { text-decoration-thickness: 2px; }
+
+/* Header */
+.top { background: #0b3d66; color: #fff; }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; padding-top: 14px; padding-bottom: 14px; }
+.brand { color: #fff; font-size: 22px; font-weight: 800; text-decoration: none; letter-spacing: -0.02em; }
+#nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+#nav a { color: #cfe0ec; text-decoration: none; font-size: 15px; padding: 4px 2px; border-bottom: 2px solid transparent; }
+#nav a:hover { color: #fff; }
+#nav a[aria-current="page"] { color: #fff; border-bottom-color: #f2b705; font-weight: 700; }
+
+/* Page */
+main.wrap { padding-top: 28px; padding-bottom: 40px; }
+h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.02em; color: #0b3d66; margin: 0 0 10px; }
+h2 { font-size: 21px; color: #0b3d66; margin: 0 0 12px; }
+h3 { font-size: 15px; color: #5b6b7a; margin: 18px 0 8px; text-transform: uppercase; letter-spacing: 0.04em; }
+.lede { font-size: 18px; color: #3c4c5c; max-width: 760px; margin: 0 0 24px; }
+
+/* Headline indicators */
+.kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 22px; }
+.kpi { background: #fff; border: 1px solid #dce6ee; border-top: 4px solid #0e7c7b; border-radius: 8px; padding: 14px 16px; }
+.kpi-label { margin: 0 0 4px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; color: #5b6b7a; }
+.kpi-value { margin: 0; font-size: 30px; font-weight: 800; color: #0b3d66; line-height: 1.1; }
+.kpi-value span { font-size: 14px; font-weight: 600; color: #5b6b7a; }
+.kpi-meta { margin: 6px 0 0; font-size: 14px; color: #1c2b38; }
+.kpi-source { margin: 2px 0 0; font-size: 12px; color: #8a99a8; }
+
+/* Cards, charts, tables */
+.card { background: #fff; border: 1px solid #dce6ee; border-radius: 8px; padding: 20px 22px; margin-bottom: 22px; }
+.chart { width: 100%; height: auto; display: block; }
+.note { font-size: 14px; color: #5b6b7a; margin: 14px 0 0; }
+.note strong { color: #1c2b38; }
+table.data { width: 100%; border-collapse: collapse; font-size: 15px; margin-top: 6px; }
+table.data th, table.data td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e6edf2; }
+table.data th { color: #5b6b7a; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+table.data td.pos { color: #0e7c7b; font-weight: 700; }
+table.data td.neg { color: #b3402e; font-weight: 700; }
+.count { font-size: 14px; color: #5b6b7a; margin: 10px 0 0; }
+
+/* Donut + legend */
+.donut-wrap { display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: center; }
+.donut { width: 240px; height: 240px; flex: none; }
+.legend { list-style: none; margin: 0; padding: 0; font-size: 15px; }
+.legend li { margin: 8px 0; }
+.swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; }
+
+/* Horizontal bars */
+.hbar { display: grid; grid-template-columns: 260px 1fr 90px; gap: 12px; align-items: center; margin: 8px 0; font-size: 15px; }
+.hbar-track { background: #e6edf2; border-radius: 4px; height: 14px; overflow: hidden; }
+.hbar-fill { display: block; height: 100%; background: #0e7c7b; border-radius: 4px; }
+.hbar-value { text-align: right; font-weight: 700; color: #0b3d66; }
+
+/* Controls */
+.controls { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-bottom: 14px; }
+.controls button { font: inherit; font-size: 14px; padding: 6px 14px; border: 1px solid #0b3d66; border-radius: 999px; background: #fff; color: #0b3d66; cursor: pointer; }
+.controls button.active { background: #0b3d66; color: #fff; }
+.controls label { font-size: 14px; color: #5b6b7a; }
+.controls input[type="search"], .controls select { font: inherit; font-size: 15px; padding: 7px 10px; border: 1px solid #b9c7d2; border-radius: 6px; background: #fff; color: #1c2b38; }
+.controls input[type="search"] { min-width: 240px; }
+.btn { font: inherit; font-size: 15px; font-weight: 700; padding: 10px 18px; border: none; border-radius: 6px; background: #0e7c7b; color: #fff; cursor: pointer; }
+.btn:hover { background: #0a6362; }
+
+/* Lists */
+.releases, .sources { margin: 0; padding-left: 20px; }
+.releases li, .sources li { margin: 8px 0; }
+.releases time { font-weight: 700; color: #0b3d66; }
+
+/* Footer */
+footer { background: #0b3d66; color: #cfe0ec; font-size: 13px; }
+footer .wrap { padding-top: 18px; padding-bottom: 18px; }
+footer p { margin: 0; }
+
+@media (max-width: 720px) {
+  h1 { font-size: 27px; }
+  .kpis { grid-template-columns: 1fr; }
+  .hbar { grid-template-columns: 1fr; gap: 2px; }
+  .hbar-value { text-align: left; }
+  .card { padding: 16px; }
+  .donut { width: 200px; height: 200px; }
+  .controls input[type="search"] { min-width: 0; width: 100%; }
+}
